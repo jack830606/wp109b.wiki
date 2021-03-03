@@ -16,3 +16,7 @@
 </body>
 </html>
 ```
+
+## Example markdown
+
+*[wiki example](markdown1.md)
